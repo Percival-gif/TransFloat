@@ -1,0 +1,7 @@
+{
+    "youdao_app_key": "在这里填入你的应用ID",
+    "youdao_app_secret": "在这里填入你的应用密钥",
+    "hotkey": "ctrl+alt+t",
+    "always_on_top": true,
+    "auto_detect_lang": true
+}

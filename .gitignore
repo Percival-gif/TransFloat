@@ -1,0 +1,39 @@
+# ---- 敏感信息 ----
+# 包含真实 API 密钥的配置文件，切勿提交！
+config/settings.json
+
+# ---- Python ----
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- 系统文件 ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ---- PyInstaller ----
+*.spec
+*.manifest
+warn-*.txt
+xref-*.html
+
+# ---- 项目内部 ----
+dev-logs/
+generate_icon.py
+create_shortcut.ps1
+
+# ---- 临时文件 ----
+*.log
+*.tmp
